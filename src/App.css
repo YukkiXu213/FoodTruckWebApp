@@ -38,7 +38,7 @@
   height: 1.5rem; /* h-6 */
   display: flex;
   align-items: flex-end;
-  gap: 2px; /* 原本 marginRight: 2px 的效果 */
+  gap: 2px; 
 }
 
 .scallop {
