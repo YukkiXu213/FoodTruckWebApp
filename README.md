@@ -1,17 +1,41 @@
-# React + Vite
+# Food Truck Favorites
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app that showcases a curated collection of food trucks, built with Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Displays a grid of food truck cards with name, cuisine type, description, rating, and price range
+- Responsive layout: 1 column on mobile, 2 on tablet, 3 on desktop
+- Striped awning header with scalloped edge decoration
+- "View Menu" button on each card triggers an alert with the truck's name
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── components/
+│   ├── AppHeader.jsx      # Striped awning + title/subtitle
+│   ├── AppFooter.jsx      # Footer banner
+│   ├── FoodTruckGrid.jsx  # Responsive card grid
+│   └── FoodTruckCard.jsx  # Individual truck card
+├── data/
+│   └── foodTrucks.js      # Static list of 12 food trucks
+├── App.jsx                # Root component
+├── App.css                # All styles (utility classes + custom)
+└── main.jsx               # Entry point
+```
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# FoodTruckApp
+```bash
+npm install
+npm run dev
+```
+
+Then open `http://localhost:5173` in your browser.
+
+## Tech Stack
+
+- React 18
+- Vite
+- Plain CSS (custom utility classes, no Tailwind)
